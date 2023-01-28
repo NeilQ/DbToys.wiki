@@ -16,7 +16,7 @@ Also, there's some extra customized string functions:
 ### Define output filename
 The output filename must defined in the template file.
 ```
-{{~ filename = (table.clean_name | string.to_pascal_case | string.to_plural) + "Controller.cs" ~}} 
+{{~ filename = (table.clean_name | string.to_pascal_case | string.to_plural) + ".cs" ~}} 
 ```
 
 ### Injected variable
