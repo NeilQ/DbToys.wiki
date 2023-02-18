@@ -13,6 +13,9 @@ Also, there's some extra customized string functions:
 >* string.to_plural
 >* string.to_kebab_case
 
+### Global Templates
+The global templates will be appended to the start of the other templates. 
+
 ### Define output filename
 The output filename must defined in the template file.
 ```
